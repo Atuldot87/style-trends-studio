@@ -1,0 +1,19 @@
+# Never commit these to GitHub
+.env
+.env.local
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+error_log
+
+# Temp files
+*.tmp
+*.swp

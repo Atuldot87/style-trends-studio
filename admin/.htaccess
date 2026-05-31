@@ -1,0 +1,8 @@
+# Protect admin panel
+Options -Indexes
+
+# Restrict includes inside admin
+<FilesMatch "^(_header|_footer)\.php$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
